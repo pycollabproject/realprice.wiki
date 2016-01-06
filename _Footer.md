@@ -1,1 +1,1 @@
-Go to the home page [here](https://github.com/pycollabproject/realprice/wiki)
+Go to the sub [here](https://reddit.com/r/pycollabproject)
