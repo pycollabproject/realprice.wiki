@@ -24,4 +24,4 @@ Other important stylistic aspects for this project are the use of single apostro
 This is relatively simple, but will help ensure consistency across the project.
 
 ____
-The IDE we would recommend using for this project is PYCharm, community edition. It features great syntax highlighting, is free, and works seamlessly with Github. Check out the Workflow page for more information on the recommended workflow.
+The IDE we would recommend using for this project is PYCharm, community edition [(available here)](https://www.jetbrains.com/pycharm/download/). It features great syntax highlighting, is free, and works seamlessly with Github. Check out the Workflow page for more information on the recommended workflow.
