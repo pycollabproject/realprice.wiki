@@ -1,0 +1,1 @@
+This is a collaborative project started on reddit. You can visit the sub [here](http://reddit.com/r/pycollabproject). The goal of this project is to create a program that crawls various real estate websites, and uses the gathered data in a visual representation of house/ apartment prices in the requested area.
