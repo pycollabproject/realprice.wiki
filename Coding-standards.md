@@ -1,18 +1,4 @@
-The coding style for this project is fairly loose, but there are several aspects that must be standardised between all developers. The most important aspect is documentation. It is requested that you document all major aspects of your code, otherwise upon pull request you will have to go back and add it in. The documentation should be something along the lines of:
-
-    # This function carries out EXAMPLE. Its output goes to EXAMPLE`
-
-    def function(example3):`
-
-        while x == 4: # logic system, returns output EXAMPLE`
-
-            return(example)`
-
-        else: # alternate logic result, returns output EXAMPLE2`
-
-            return(example2)`
-
-You do not always need to be that in depth, but especially with more complex/ obscure code, please ensure that it is well documented.
+The coding style for this project is very close to PEP 0008. Read through the guide [here](https://www.python.org/dev/peps/pep-0008/), and keep referring to that if you have general queries. The most important aspect for this project is the documentation. The most important aspect is documentation. There are examples in the guide. Write docstrings for all public modules, functions, classes, and methods, to ensure readability of code.
 
 ____
 Other important stylistic aspects for this project are the use of single apostrophe for string designation, and double quote for text shown to user, as follows:
@@ -21,7 +7,7 @@ Other important stylistic aspects for this project are the use of single apostro
     
     print("Hello!")
 
-This is relatively simple, but will help ensure consistency across the project.
+This is relatively simple, but will help ensure consistency across the project. (Note that this can be changed if a single apostrophe or double quote is used in the text).
 
 ____
-The IDE we would recommend using for this project is PYCharm, community edition [(available here)](https://www.jetbrains.com/pycharm/download/). It features great syntax highlighting, is free, and works seamlessly with Github. Check out the Workflow page for more information on the recommended workflow.
+The IDE we would recommend using for this project is PYCharm, community edition ([available here](https://www.jetbrains.com/pycharm/download/)). It features great syntax highlighting, is free, and works seamlessly with Github. Check out the Workflow page for more information on the system we use to work on this project.
