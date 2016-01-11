@@ -1,10 +1,8 @@
-This project will have several required workflow aspects, and some others that are strongly recommended, but not required. The basic project structure will be as follows: 
+This project will have several required workflow aspects, to ensure minimal conflicts and 
 
-The main branch will contain the current, deployable code. Code in this branch is *Never* worked on directly, but all teams will be able to clone the main branch to get the latest working version.
+Each user will create a branch from master, in the same repo, with the following name: "(Team).devbranch_(Username)". This will ensure code is easily identifiable. From there, you are free to make as many commits as you want, and comment on each other's code.
 
-Each team will have their own branch of the project. This will contain a working version of the code, with frequent updates from the users. As frequently as required, the team leader will merge this with the main branch after a successful Pull is carried out.
-
-Collaborators should branch from their team's branch, and then commit to their personal branch frequently. When they think they have added something worth merging with their team's branch, they create a Pull request, at which point other users can comment on your code and try to find bugs in it. Once the OK is given from the team manager, the code is merged to the team Branch. 
+When you feel like your code is ready for deployment (this doesn't mean you've written the whole thing, just a meaningful addition without major bugs) create a pull request from your branch to your team's devbranch. At this point, other people will come by and critique it. If there are any problems, fix them and resubmit the PR. If not, woohoo your code is merged to your team's devbranch. At this point, it will undergo testing to ensure it works, and then a pull request will be created to merge devbranch with master. From the master, every once in a while we will push stable updates to the production branch, which is saved as the latest release candidate. Once the project is sufficiently underway, the production branch will be pushed to a server to host the website. 
 
 Always keep an eye out on what others are doing, and do your best to look over other people's code when they create pull requests, an comment any ideas or problems you find. As always, if you have any questions do feel free to contact anyone on the mod team, or the community managers.
 
